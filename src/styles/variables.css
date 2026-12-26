@@ -1,0 +1,60 @@
+@font-face {
+  font-family: "Sora";
+  font-style: normal;
+  font-weight: 500 800;
+  font-display: swap;
+  src: url("npm:@fontsource-variable/sora/files/sora-latin-wght-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url("npm:@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2") format("woff2");
+}
+:root {
+  --ink: #191731;
+  --ink-soft: #45435c;
+  --muted: #63617a;
+  --bg: #fffaf0;
+  --surface: #ffffff;
+  --border: #dddae7;
+  --primary: #5338d3;
+  --primary-dark: #38259f;
+  --primary-tint: #ede9ff;
+  --accent: #ffcc43;
+  --pending: #9a6700;
+  --pending-bg: #fdf3d7;
+  --assigned: #1d5fbf;
+  --assigned-bg: #e1ecfa;
+  --progress: #b54708;
+  --progress-bg: #fde9d5;
+  --resolved: #1a7f4b;
+  --resolved-bg: #ddf3e6;
+  --rejected: #b42318;
+  --rejected-bg: #fbe4e1;
+  --low: #5b6573;
+  --low-bg: #eceef1;
+  --shadow-sm: 0 2px 5px color-mix(in srgb, var(--ink-soft) 7%, transparent);
+  --shadow-md: 0 12px 28px color-mix(in srgb, var(--ink-soft) 11%, transparent);
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 20px;
+  --s6: 24px;
+  --s8: 32px;
+  --s10: 40px;
+  --s12: 48px;
+  --s16: 64px;
+  --xs: 12px;
+  --sm: 13px;
+  --base: 15px;
+  --lg: 18px;
+  --xl: 24px;
+  --display: clamp(34px, 4vw, 58px);
+  --heading: "Sora", "Trebuchet MS", sans-serif;
+  --body: "DM Sans", Arial, sans-serif;
+}
